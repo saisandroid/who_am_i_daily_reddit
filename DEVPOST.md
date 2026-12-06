@@ -7,6 +7,7 @@
 - **App Listing URL:** https://developers.reddit.com/apps/who-am-i-daily
 - **Public Test Subreddit (< 200 members):** https://www.reddit.com/r/who_am_i_daily_dev
 - **Live Demo Post URL:** https://www.reddit.com/r/who_am_i_daily_dev/comments/1ye1sqn/who_am_i_daily_mystery_16_20261206/
+- **Public GitHub Repository:** https://github.com/saisandroid/who_am_i_daily_reddit
 
 ---
 
